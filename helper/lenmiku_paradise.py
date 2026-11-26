@@ -75,7 +75,15 @@ if __name__ == "__main__":
         print(f"Processing {event_name} ...")
 
         media_ = [
-            # Medium("", [Source("", (RT.Reliable, OT.Official))]),
+            Medium(
+                "01_DMH_NikVoAAYX70.png",
+                [
+                    Source(
+                        "https://x.com/vo_para/status/919296450164428800",
+                        (RT.Reliable, OT.OfficialExt),
+                    )
+                ],
+            ),
             # Medium("", [Source("", (RT.Reliable, OT.Official))]),
             # Medium("", [Source("", (RT.Reliable, OT.Official))]),
         ]
